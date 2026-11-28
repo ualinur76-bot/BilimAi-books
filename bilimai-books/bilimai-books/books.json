@@ -6,28 +6,8 @@
       "grade": 7,
       "subject": "algebra",
       "lang": "ru",
-      "title": {
-        "ru": "Алгебра. 7 класс",
-        "kk": "Алгебра. 7 сынып",
-        "en": "Algebra. Grade 7"
-      },
-      "author": "Автор",
-      "year": 2024,
-      "file": "books/algebra-7-ru.pdf",
-      "cover": "covers/algebra-7-ru.jpg",
-      "hue": 140
-    },
-    {
-      "id": "kazakh-lang-5-kk",
-      "grade": 5,
-      "subject": "kazakh_lang",
-      "lang": "kk",
-      "title": {
-        "ru": "Казахский язык. 5 класс",
-        "kk": "Қазақ тілі. 5 сынып",
-        "en": "Kazakh. Grade 5"
-      },
-      "file": "books/kazakh-lang-5-kk.pdf"
+      "title": { "ru": "Алгебра. 7 класс", "kk": "Алгебра. 7 сынып", "en": "Algebra. Grade 7" },
+      "file": "books/алгебра.pdf"
     }
   ]
 }
